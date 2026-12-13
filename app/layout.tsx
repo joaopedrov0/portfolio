@@ -42,6 +42,12 @@ export default function RootLayout({
           <div className="flex-1">{children}</div>
           <Footer />
         </Providers>
+        {/* Cloudflare Web Analytics: page views on GitHub Pages. The token is public by design. */}
+        <script
+          type="module"
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon='{"token": "96c1b0f9495f4eeeb6581748d935ad02"}'
+        ></script>
       </body>
     </html>
   );
