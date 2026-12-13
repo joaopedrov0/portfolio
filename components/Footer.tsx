@@ -22,6 +22,7 @@ export default function Footer() {
           <a href={profiles.devto} className="text-zinc-300 hover:text-white">Dev.to</a>
           <span className="text-zinc-400">© {new Date().getFullYear()} João Pedro V.</span>
         </div>
+        <p className="w-full text-xs text-zinc-500">{t('contact.analytics')}</p>
       </div>
     </footer>
   );
