@@ -50,6 +50,7 @@ export const translations = {
     },
     contact: {
       title: 'Vamos conversar?',
+      analytics: 'Este site usa o Cloudflare Web Analytics para contar visitas, sem cookies nem rastreamento pessoal.',
     },
     projectsPage: {
       title: 'Projetos',
@@ -135,6 +136,7 @@ export const translations = {
     },
     contact: {
       title: "Let's talk?",
+      analytics: 'This site uses Cloudflare Web Analytics to count visits, with no cookies or personal tracking.',
     },
     projectsPage: {
       title: 'Projects',
